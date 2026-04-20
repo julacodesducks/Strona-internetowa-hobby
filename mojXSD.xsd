@@ -1,0 +1,290 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+    <xs:simpleType name="LiczbaLubTekstTyp">
+        <xs:union memberTypes="xs:integer xs:string"/>
+    </xs:simpleType>
+
+    <xs:simpleType name="nazwaID">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="50"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="krotkiTekst">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="100"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="punktTyp">
+        <xs:restriction base="xs:string">
+            <xs:minLength value="1"/>
+            <xs:maxLength value="500"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="ListaTematowTyp">
+        <xs:list itemType="xs:string"/>
+    </xs:simpleType>
+
+    <xs:simpleType name="typEtykietyPattern">
+        <xs:restriction base="xs:string">
+             <xs:pattern value=".*:"/>
+        </xs:restriction>
+    </xs:simpleType>
+
+
+    <xs:attribute name="id" type="nazwaID"/>
+
+    <xs:attributeGroup name="zdjecieILinkGrupa">
+        <xs:attribute name="source" type="xs:string" use="required"/> <xs:attribute name="opis" type="krotkiTekst"/>
+    </xs:attributeGroup>
+
+    <xs:group name="DaneKontaktoweGrupa">
+        <xs:sequence>
+            <xs:element name="kontaktTelefon">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="etykieta" type="xs:string"/>
+                        <xs:element name="numer" type="xs:string"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+            <xs:element name="kontaktAdres">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="etykieta" type="xs:string"/>
+                        <xs:element name="adres" type="xs:string"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+    </xs:group>
+
+
+    <xs:element name="komorka">
+        <xs:complexType>
+            <xs:simpleContent>
+                <xs:extension base="xs:string">
+                    <xs:attribute name="naglowek" type="xs:string"/>
+                    <xs:attribute name="temat" type="xs:string"/>
+                </xs:extension>
+            </xs:simpleContent>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="linkTyp">
+        <xs:simpleContent>
+            <xs:extension base="xs:string">
+                <xs:attributeGroup ref="zdjecieILinkGrupa"/>
+            </xs:extension>
+        </xs:simpleContent>
+    </xs:complexType>
+
+    <xs:element name="link" type="linkTyp"/>
+
+    <xs:element name="wiersz">
+        <xs:complexType mixed="true">
+            <xs:choice minOccurs="0" maxOccurs="unbounded">
+                <xs:element ref="komorka"/>
+                <xs:element ref="link"/>
+            </xs:choice>
+            <xs:attribute name="naglowek" type="xs:string"/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:element name="tabela">
+        <xs:complexType>    
+            <xs:sequence>
+                <xs:element ref="wiersz" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="zdjecieTyp">
+        <xs:attributeGroup ref="zdjecieILinkGrupa"/>
+    </xs:complexType>
+
+    <xs:complexType name="opisTyp" mixed="true">
+        <xs:choice minOccurs="0" maxOccurs="unbounded">
+            <xs:element ref="link"/>
+            <xs:element name="punkt" type="punktTyp"/>
+            <xs:element name="dataDodania" type="xs:date"/>
+        </xs:choice>
+    </xs:complexType>
+
+    <xs:element name="opis" type="opisTyp"/>
+
+    <xs:complexType name="podrozdzialTyp">
+        <xs:sequence>
+            <xs:element ref="opis" minOccurs="0"/>
+            <xs:element name="wazne" type="xs:string" minOccurs="0"/>
+            <xs:element ref="link" minOccurs="0"/>
+        </xs:sequence>
+        <xs:attribute name="temat" type="ListaTematowTyp"/>
+    </xs:complexType>
+
+    <xs:complexType name="rozdzialTyp">
+        <xs:choice maxOccurs="unbounded">
+            <xs:element name="tytulRozdzialu" type="krotkiTekst"/>
+            <xs:element ref="opis"/>
+            <xs:element ref="tabela"/>
+            <xs:element name="punkt" type="punktTyp"/>
+            <xs:element name="podrozdzial" type="podrozdzialTyp"/>
+            <xs:element name="zacheta" type="xs:string"/>
+        </xs:choice>
+    </xs:complexType>
+
+    <xs:element name="odnosnik">
+        <xs:complexType mixed="true">
+            <xs:sequence>
+                <xs:element ref="link" minOccurs="0"/>
+            </xs:sequence>
+            <xs:attribute name="miejsce" type="krotkiTekst" use="required"/>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="poleTyp">
+        <xs:sequence>
+            <xs:element name="etykieta">
+                <xs:complexType mixed="true">
+                    <xs:sequence>
+                         <xs:element ref="link" minOccurs="0"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+            
+            <xs:element name="opcje" minOccurs="0">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="opcja" maxOccurs="unbounded">
+                            <xs:complexType>
+                                <xs:simpleContent>
+                                    <xs:extension base="xs:string">
+                                        <xs:attribute name="wartosc" type="LiczbaLubTekstTyp" use="required"/>
+                                        <xs:attribute name="domyslna" type="xs:string" use="optional"/>
+                                    </xs:extension>
+                                </xs:simpleContent>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+
+            <xs:element name="domyslna_wartosc" minOccurs="0">
+                <xs:complexType>
+                    <xs:attribute name="zaznaczony" type="xs:string"/>
+                </xs:complexType>
+            </xs:element>
+        </xs:sequence>
+
+        <xs:attribute name="nazwa" type="krotkiTekst" use="required"/>
+        <xs:attribute name="typ" type="krotkiTekst" use="required"/>
+        <xs:attribute name="wymagane" use="required">
+            <xs:simpleType>
+                <xs:restriction base="xs:string">
+                    <xs:pattern value="tak|nie"/>
+                </xs:restriction>
+            </xs:simpleType>
+        </xs:attribute>
+    </xs:complexType>
+
+    <xs:element name="formularz">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="tytul">
+                    <xs:simpleType>
+                        <xs:restriction base="xs:string">
+                            <xs:minLength value="1"/>
+                            <xs:maxLength value="200"/>
+                        </xs:restriction>
+                    </xs:simpleType>
+                </xs:element>
+                
+                <xs:element name="pole" type="poleTyp" maxOccurs="unbounded"/>
+                
+                <xs:element name="akcja" maxOccurs="unbounded">
+                    <xs:complexType>
+                        <xs:sequence>
+                            <xs:element name="etykieta" type="xs:string"/>
+                        </xs:sequence>
+                        <xs:attribute name="typ" type="xs:string"/>
+                    </xs:complexType>
+                </xs:element>
+            </xs:sequence>
+
+            <xs:attribute ref="id"/>
+            <xs:attribute name="akcja" type="xs:anyURI" use="required"/>
+            <xs:attribute name="metoda" use="optional">
+                <xs:simpleType>
+                    <xs:restriction base="xs:string">
+                        <xs:enumeration value="post"/>
+                        <xs:enumeration value="get"/>
+                    </xs:restriction>
+                </xs:simpleType>
+            </xs:attribute>
+        </xs:complexType>
+    </xs:element>
+
+    <xs:complexType name="stronaTyp">
+        <xs:choice maxOccurs="unbounded">
+            <xs:element name="tytul" type="krotkiTekst"/>
+            <xs:element name="rozdzial" type="rozdzialTyp"/>
+            <xs:element name="wstep" type="xs:string"/>
+            <xs:element name="zdjecie" type="zdjecieTyp"/>
+            <xs:element ref="odnosnik"/>
+            <xs:element name="opisDoZdjec" type="krotkiTekst"/>
+            <xs:element ref="tabela"/>
+            <xs:element ref="formularz"/>
+            
+            <xs:element name="powrot">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element ref="link"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+
+            <xs:element name="daneKontaktowe">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="tytul" type="xs:string"/>
+                        <xs:group ref="DaneKontaktoweGrupa"/>
+                        <xs:element name="kontaktPrzycisk">
+                            <xs:complexType>
+                                <xs:sequence>
+                                    <xs:element name="etykieta" type="xs:string"/>
+                                    <xs:element name="przycisk" type="xs:string"/>
+                                </xs:sequence>
+                            </xs:complexType>
+                        </xs:element>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+
+            <xs:element name="galeria">
+                <xs:complexType>
+                    <xs:sequence>
+                        <xs:element name="zdjecie" type="zdjecieTyp" maxOccurs="unbounded"/>
+                    </xs:sequence>
+                </xs:complexType>
+            </xs:element>
+
+            <xs:element ref="opis"/>
+
+        </xs:choice>
+        <xs:attribute ref="id" use="required"/>
+    </xs:complexType>
+
+    <xs:element name="szydelkowanie">
+        <xs:complexType>
+            <xs:sequence>
+                <xs:element name="strona" type="stronaTyp" maxOccurs="unbounded"/>
+            </xs:sequence>
+        </xs:complexType>
+    </xs:element>
+
+</xs:schema>

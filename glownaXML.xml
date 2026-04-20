@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<szydelkowanie xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="mojXSD.xsd">
+    <strona id="glowna">
+        <tytul>Szydełkowanie</tytul>
+        <rozdzial>
+            <tytulRozdzialu> W skrócie o szydełkowaniu </tytulRozdzialu>
+            <opis> Szydełkowanie to popularna forma rękodzieła, polegająca na przeciąganiu włóczki (lub innych materiałów) przez pętelki za pomocą szydełka.
+             Technika ta rozwinęła się już w XIX wieku z formy 
+             <link source="https://pl.wikipedia.org/wiki/Haft_%C5%82a%C5%84cuszkowy">haftu łańcuszkowego</link> 
+             wykonywanego przy użyciu szydełka zamiast igły. Mimo swojej długiej historii, 
+             szydełkowanie pozostaje popularnym hobby i formą sztuki, 
+             <link source="https://pl.wikipedia.org/wiki/Haft_%C5%82a%C5%84cuszkowy">z licznymi wzorami i technikami</link> 
+             dostępnymi dla entuzjastów na całym świecie. Jest to nie tylko 
+             sposób na tworzenie praktycznych przedmiotów, ale także forma wyrazu artystycznego i relaksu.
+            </opis>
+        </rozdzial>
+        <rozdzial>
+            <tytulRozdzialu> Szydełkowanie a dzierganie - czy jest jakaś różnica? </tytulRozdzialu>
+            <opis> Wielu ludzi używa terminu "szydełkowanie" i "dzierganie" zamiennie, 
+             ale w rzeczywistości odnoszą się one do dwóch różnych technik rękodzieła. 
+             W tej tabeli porównamy te 2 techniki i poznamy ich wady i zalety
+            </opis>
+            <tabela>
+                <wiersz>
+                    <komorka naglowek="tak">Szydełkowanie</komorka>
+                    <komorka naglowek="tak">Dzierganie</komorka>
+                </wiersz>
+                <wiersz>
+                    <komorka temat="szydelkowanie">
+                        Używamy jednego szydełka, zakończonego haczykiem
+                    </komorka>
+                    <komorka temat="dzierganie">
+                        Używamy 2 drutów, prosto zakończonych
+                    </komorka>
+                </wiersz>
+                <wiersz>
+                    <komorka temat="szydelkowanie">
+                        Tworzymy jedno oczko na raz
+                    </komorka>
+                    <komorka temat="dzierganie">
+                        Operujemy wieloma oczkami na raz
+                    </komorka>
+                </wiersz>
+                <wiersz>
+                    <komorka temat="szydelkowanie">
+                        Łatwo naprawić swoje błędy, bez rozpruwania sporej części projektu
+                    </komorka>
+                    <komorka temat="dzierganie">
+                        Przy popełnieniu błędu, często wymaga on rozprucia większej części pracy
+                    </komorka>
+                </wiersz>
+                <wiersz>
+                    <komorka temat="szydelkowanie">
+                        Technika służy do wykonywania płaskich dzianin, jak i maskotek, serwetek i innych dodatków
+                    </komorka>
+                    <komorka temat="dzierganie">
+                        Technika służy głównie do wykonywania ubrań i akcesoriów
+                    </komorka>
+                </wiersz>
+                <wiersz>
+                    <komorka temat="szydelkowanie">
+                        Potrzebna jest większa ilość włóczki, projekty są zazwyczaj cięższe
+                    </komorka>
+                    <komorka temat="dzierganie">
+                        Ekonomiczne wykorzystanie włóczki, dziergane projekty są bardziej ażurowe i lekkie
+                    </komorka>
+                </wiersz>
+            </tabela>
+        </rozdzial>
+        <rozdzial>
+            <tytulRozdzialu> Techniki szydełkowania </tytulRozdzialu>
+            <punkt>Szydełkowanie mozaikowe: wykorzystuje 2 lub więcej kolorów, aby stworzyć efektowne wzory geometryczne.</punkt>
+            <punkt>Kwadrat babuni (ang. granny square): jeden z bardziej popularnych wyrobów szydełkowych. Do wykonania kwadratu babuni wykorzystuje 
+             się podstawowe sploty szydełkowe. Może być wykonany z jednego koloru włóczki lub kilku. Większe prace powstają z 
+             połączenia wielu kwadratów.</punkt>
+            <punkt>Amigurumi: japońska technika tworzenia małych, wypchanych zabawek i figurek, często zwierząt lub postaci z kreskówek.</punkt>
+            <punkt>Szydełkowanie w stylu dowolnym (ang. freeform lub freestyle): szydełkowanie bez konkretnego planu, wzoru, czy instrukcji. 
+             Używając tej techniki można łączyć różne style szydełkowania w dowolny sposób.</punkt>
+            <punkt>Koronka szydełkowa: technika pracy pojedynczymi nitkami. Jej wygląd powinien charakteryzować się lekką, ażurową strukturą, 
+             którą osiąga się za pomocą łączenia gęstych i rzadkich splotów. Powstają dzięki temu bardzo skomplikowane wzory.</punkt>
+        </rozdzial>
+        <zdjecie source="misie.jpg" opis="Breloczki misie na szydełku" />
+        <zdjecie source="jamnik.jpg" opis="Zakładka jamnik zrobiona na szydełku" />
+        <odnosnik miejsce="galeriaPrac">
+            Aby zobaczyć przykłady tych technik, zapraszam do mojej 
+            <link source="#galeria">galerii prac</link>.
+        </odnosnik>
+        <odnosnik miejsce="galeriaPrac">
+            Więcej informacji na temat technik szydełkowania można znaleźć 
+            <link source="https://pl.wikipedia.org/wiki/Szyde%C5%82kowanie#Techniki_szyde%C5%82kowania">tutaj</link>.
+        </odnosnik>
+        <odnosnik miejsce="galeriaPrac">
+            <link source="#goraStrony">Wróć na górę strony</link>.
+        </odnosnik>
+    </strona>
+
+    <strona id="oMnie">
+        <tytul>🔮⭐ Twórca ⭐🔮</tytul>
+        <rozdzial>
+            <tytulRozdzialu>Parę słów o mnie</tytulRozdzialu>
+            <opis> Moja przygoda z szydełkowaniem zaczęła się kilka lat temu, kiedy COVID-19 zamknął nas w domu i pozostawił z nudą. 
+             Szukałam wtedy kreatywnego zajęcia, które pozwoliłoby mi się zrelaksować i wyrazić swoją twórczość. Robiąc porządki znalazłam starą włóczkę 
+             z zajęć techniki jeszcze z podstawówki i postanowiłam spróbować swoich sił w szydełkowaniu. Od tamtej pory zakochałam się w tej technice rękodzieła.
+             Pomysłów na projekty mam pełno i ciągle uczę się nowych wzorów i technik. Szydełkowanie stało się dla mnie nie tylko hobby, ale także sposobem 
+             na wyciszenie umysłu i oderwaniem się od codziennych trosk. Choć pomysłów na projekty jest dużo, to jednak czasem brakuje mi motywacji, aby je 
+             zrealizować. Stąd tyle nieskończonch projektów w mojej kolekcji! Może po kolejnym wrócę do tych starszych? (pewnie nie🫣)
+            </opis>
+        </rozdzial>
+        <rozdzial>
+            <tytulRozdzialu>Jak zaczęłam naukę szydełkowania?</tytulRozdzialu>
+            <opis> Pierwsze kroki w szydełkowaniu stawiałam dzięki filmikom na YouTube (linki do polecanych kanałów znajdziesz 
+             <link source="#jakzaczac.html#polecane">tutaj</link>). 
+             Było tam mnóstwo tutoriali dla początkujących, które krok po kroku pokazywały, jak wykonać podstawowe ściegi i proste projekty. 
+             Nie była to najprostsza droga, ponieważ szydełkowanie wymaga ogromnej cierpliwości i precyzji, a ja często się zniechęcałam, gdy coś mi nie 
+             wychodziło. Wiele razy rozrywałam włóczkę przez przypadek, marnowałam dziesiątki metrów materiału aby nauczyć się prawidłowo robić oczka. 
+             Jednak z czasem, dzięki praktyce i wytrwałości, zaczęłam robić postępy. Po opanowaniu podstawowych ściegów, od razu przeszłam do robienia 
+             większego projektu, jakim była letnia koszulka z wiązaniem z tyłu. Napotkałam wiele problemów po drodze, kupując zły kolor włóczki czy robiąc 
+             koszulkę za małą. Z tego powodu zmuszona byłam do niszczenia projektu i zaczynania go od nowa 2 razy. Byłam bliska poddania się, jednak dziś jest 
+             to mój ulubiony element garderoby na lato!
+
+             Od tamtej pory nauczyłam się wielu nowych technik i wzorów, eksperymentując z różnymi rodzajami włóczki i narzędziami. 
+             Nauczyłam się tworzyć projekty znacznie większe, takie jak swetry czy amigurumi. Niektóre z nich udało mi się nawet sprzedać dla 
+             zainteresowanych znajomych i rodziny. Dodatkowo, szydełkowanie pozwoliło mi zaoszczędzić czas i pieniądze na prezenty, ponieważ mogłam 
+             tworzyć unikalne, ręcznie robione upominki dla bliskich.
+            </opis>
+        </rozdzial>
+        <rozdzial>
+            <tytulRozdzialu>Czy da się na tym zarobić?</tytulRozdzialu>
+            <opis> Jeśli myślisz o szydełkowaniu jako o sposobie na zarabianie pieniędzy, to odpowiedź brzmi: tak, jest to możliwe, ale wymaga to dużo pracy 
+             i zaangażowania. Wiele osób sprzedaje swoje ręcznie robione wyroby na platformach takich jak Etsy, Instagram czy Facebook Marketplace. 
+             Można tam znaleźć klientów, którzy doceniają unikalność i jakość ręcznie robionych produktów. Jednak konkurencja jest duża, więc ważne jest, 
+             aby wyróżnić się na tle innych sprzedawców. Dobrze wykonane zdjęcia, atrakcyjne opisy produktów i aktywna obecność w mediach społecznościowych 
+             mogą pomóc przyciągnąć klientów. Niestety szydełkowanie może być czasochłonne, więc ważne jest, aby odpowiednio wycenić swoje produkty, 
+             uwzględniając koszty materiałów i czas poświęcony na ich wykonanie. To właśnie ze względu na czasochłonność wielu szydełkowiczów traktuje 
+             to jako hobby lub dodatkowe źródło dochodu, a nie główne zajęcie zarobkowe, ponieważ mało ludzi jest w stanie docenić wartość ręcznie robionych 
+             wyrobów na tyle, aby pokryć koszty i czas pracy.
+
+             Osobiście szydełkowanie sprawia mi ogromną radość i satysfakcję, niezależnie od tego, czy zarabiam na tym pieniądze, czy nie. 
+             Moje doświadczenie ze sprzedażą jest bardzo ograniczone, ponieważ raczej skupiam się na tworzeniu rzeczy dla siebie i bliskich w formie prezentów.
+             Jednakże, jeśli ktoś jest zainteresowany zakupem moich prac, chętnie podejmę się realizacji zamówienia.
+            </opis>
+        </rozdzial>
+
+        <zdjecie source="ja.jpg" opis="Ja szydełkująca na kanapie" />
+        <opisDoZdjec>Poniżej amigurumi postaci z anime wykonane przeze mnie na zamówienie dla znajomej:</opisDoZdjec>
+        <zdjecie source="amigurumi.jpg" opis="Amigurumi na zamówienie" />
+        <daneKontaktowe>
+            <tytul>Zdecydowałeś się zacząć szydełkować i potrzebujesz wskazówek? A może chciałbyś zamówić u mnie coś dla siebie lub bliskiej osoby? Skontaktuj się ze mną!</tytul>
+            <kontaktTelefon>
+                <etykieta>Telefon:</etykieta>
+                <numer>+48 123 456 789</numer>
+            </kontaktTelefon>
+            <kontaktAdres>
+                <etykieta>Adres:</etykieta>
+                <adres>Gdańsk Główne Miasto</adres>
+            </kontaktAdres>
+            <kontaktPrzycisk>
+                <etykieta>Lub skontaktuj się przez maila, korzystając z formularza zamieszczonego na kolejnej stronie:</etykieta>
+                <przycisk>Kliknij i przejdź!</przycisk>
+            </kontaktPrzycisk>
+        </daneKontaktowe>
+    </strona>
+
+    <strona id="galeriaPrac">
+        <tytul>Galeria prac</tytul>
+        <opis>Galeria moich prac oraz inspiracji na projekty z internetu:</opis>
+        <galeria>
+                <zdjecie source="tapestry.jpg" opis="Popularne plakaty 'tapestry'" />
+                <zdjecie source="amigurumi.jpeg" opis="Amigurumi postaci z anime zrobione przeze mnie na zamówienie" />
+                <zdjecie source="mojSweter.jpg" opis="Ażurowy sweterek" />
+                <zdjecie source="kamizelka.jpeg" opis="Kamizelka 'vest' wykonana przeze mnie" />
+                <zdjecie source="leniwiec.jpg" opis="Ozdoba na doniczkę" />
+                <zdjecie source="torba.jpg" opis="Torba wykonana z pomocą 'granny square'" />
+                <zdjecie source="spodnica.jpg" opis="Spódnica maxi" />
+                <zdjecie source="kolczyki.jpg" opis="Kolczyki kwiaty" />
+                <zdjecie source="zaba.jpg" opis="Żaba na szydełku" />
+        </galeria>
+    </strona>
+
+    <strona id="jakZaczac">
+        <tytul>Jak zacząć swoją przygodę z szydełkiem?</tytul>
+        <zdjecie source="cover.jpg" opis="Włóczka" />
+        <wstep>Szydełkowanie to wspaniałe hobby, które pozwala tworzyć piękne i praktyczne przedmioty za pomocą prostych narzędzi i materiałów. 
+         Jeśli jesteś zainteresowany rozpoczęciem swojej przygody z szydełkowaniem, oto kilka porad, które pomogą Ci zacząć:</wstep>
+        <rozdzial>
+            <tytulRozdzialu>Narzędzia:</tytulRozdzialu>
+            <opis>
+                Aby rozpocząć projekt na szydełku ważny jest dobór odpowiednich narzędzi, zgodnie z etykietą na włóczce jak i samym zamysłem projektu.
+                <punkt>Szydełko - Wybierz szydełko odpowiednie do rodzaju włóczki, którą zamierzasz używać. Szydełka są dostępne w różnych rozmiarach, 
+                 więc zacznij od średniego rozmiaru, np. 4-5 mm.</punkt>
+                <punkt>Włóczka - Na początek wybierz miękką i łatwą do pracy włóczkę, taką jak bawełniana lub akrylowa. 
+                 Unikaj zbyt cienkich lub zbyt grubych włóczek na początku.</punkt>
+                <punkt>Nożyczki - Przydatne do cięcia włóczki.</punkt>
+                <punkt>Igła dziewiarska - Do wykańczania projektów i ukrywania końcówek włóczki.</punkt>
+            </opis>
+        </rozdzial>
+
+        <rozdzial>
+            <tytulRozdzialu> Materiały i podstawowe sploty:</tytulRozdzialu>
+            <podrozdzial temat="wloczka">
+                <opis>Do szydełkowania używa się z włókien naturalnych (roślinnych i zwierzęcych) i chemicznych. Przędza naturalna roślinna, 
+                 z której najczęściej powstają produkty szydełkowe to: bawełna, len, juta, sizal.
+                 Do najpopularniejszych włókien pochodzenia zwierzęcego użytkowanych w szydełkowaniu zaliczamy jedwab i wełnę. 
+                 W przypadku włókien chemicznych sztucznych i syntetycznych: akryl, nylon, poliester, poliolefiny i wiskozę. Stosuje się też bambus, 
+                 włóczkę naturalną poddaną obróbce chemicznej oraz mieszanki włókien naturalnych i chemicznych.
+                 Na początek polecam włóczki bawełniane lub akrylowe o średniej grubości (np. kategoria 4 - medium). 
+                 Są one łatwe do pracy i dostępne w różnych kolorach. Są również przystępne cenowo. Włóczka bawełniana jest idealna na letnie projekty, 
+                 podczas gdy akrylowa jest bardziej uniwersalna.
+                </opis>
+                <wazne>Ważne: Unikaj zbyt cienkich włóczek (np. kategoria 0-2) na początek, ponieważ mogą być trudniejsze do pracy dla początkujących. 
+                 Sprawdź etykietę włóczki, aby dowiedzieć się, jaki rozmiar szydełka jest zalecany do danej włóczki. Nie wyrzucaj banderoli! 
+                 Kiedy skończy Ci się motek, warto mieć etykietę pod ręką, aby dobrać dokładnie taki sam kolor.</wazne>
+            </podrozdzial>
+
+            <podrozdzial temat="sciegi">
+                <opis>
+                 Wyróżnia się 4 podstawowe ściegi szydełkowe: łańcuszek, oczko ścisłe, półsłupek i słupek. 
+                 Wszystkie pozostałe ściegi i sploty powstają na ich bazie. Najprostszy z nich to łańcuszek, który jest podstawą do rozpoczęcia 
+                 każdego projektu szydełkowego. Następnie warto nauczyć się oczka ścisłego, które jest używane do tworzenia gęstych i trwałych tkanin. 
+                 Półsłupek i słupek są bardziej zaawansowanymi ściegami, które pozwalają na tworzenie różnych tekstur i wzorów. 
+                 Po opanowaniu tych podstawowych ściegów, możesz zacząć eksperymentować z bardziej skomplikowanymi wzorami i technikami. 
+                 Do tworzenia amigurumi najczęściej używa się oczka ścisłego. Żeby jednak rozpocząć pracę nad pluszakiem lub nawet czapką, 
+                 musisz najpierw opanować podstawowe ściegi i 
+                 <link source="https://www.youtube.com/watch?v=p298HxgsO1s">magiczne kółko</link>.
+                </opis>
+            </podrozdzial>
+            <zacheta>Do nauki nie potrzebujesz żadnych płatnych kursów! Wystarczy cierpliwość i odpowiednie filmy instruktażowe na Youtube. 
+             Nauka szydełkowania to proces, który wymaga praktyki i cierpliwości. Nie zrażaj się początkowymi trudnościami - 
+             z czasem nabierzesz wprawy i pewności siebie. Powodzenia!</zacheta>
+        </rozdzial>
+
+        <tabela>
+            <wiersz naglowek="tak">Nazwa kanału</wiersz>
+            <wiersz><link source="https://www.youtube.com/@simplydaisy15">simplydaisy</link></wiersz>
+            <wiersz><link source="https://www.youtube.com/c/AmigurumiToday">Amigurumi Today</link></wiersz>
+            <wiersz><link source="https://www.youtube.com/@AlliNicole/featured">Alli Nicole</link></wiersz>
+            <wiersz><link source="https://www.youtube.com/@amazingishgrace/videos">amazingishgrace</link></wiersz>
+            <wiersz><link source="https://www.youtube.com/@AmiaMikanclCrochet">AmiaMikancl Crochet</link></wiersz>
+        </tabela>
+        
+        <formularz id="kontakt" akcja="odbierz.php" metoda="post">
+            <tytul>Chciałbyś podzielić się swoimi doświadczeniami lub masz pytania? Napisz do mnie!</tytul>
+
+            <pole nazwa="imie" typ="tekst" wymagane="tak">
+                <etykieta>Imię:</etykieta>
+            </pole>
+
+            <pole nazwa="email" typ="email" wymagane="tak">
+                <etykieta>Email:</etykieta>
+            </pole>
+
+            <pole nazwa="plec" typ="radio" wymagane="nie">
+                <etykieta>Płeć (opcjonalnie, podawana w celu statystyk):</etykieta>
+                <opcje>
+                    <opcja wartosc="kobieta">Kobieta</opcja>
+                    <opcja wartosc="mezczyzna">Mężczyzna</opcja>
+                    <opcja wartosc="woleNiePodawac">Wolę nie podawać</opcja>
+                </opcje>
+            </pole>
+
+            <pole nazwa="powodWiadomosci" typ="select" wymagane="tak">
+                <etykieta>Powód wiadomości:</etykieta>
+                <opcje>
+                    <opcja wartosc="zamowienie" domyslna="tak">Złóż zamówienie</opcja>
+                    <opcja wartosc="ulepszenie">Pomysł na ulepszenie strony</opcja>
+                    <opcja wartosc="pytanie">Pytanie do nauki szydełkowania</opcja>
+                    <opcja wartosc="inne">Inne</opcja>
+                </opcje>
+            </pole>
+
+            <pole nazwa="dataUrodzenia" typ="date" wymagane="nie">
+                <etykieta>Data urodzenia (opcjonalnie):</etykieta>
+            </pole>
+
+            <pole nazwa="tresc" typ="tekst" wymagane="tak">
+                <etykieta>Treść:</etykieta>
+            </pole>
+
+            <pole nazwa="regulamin" typ="checkbox" wymagane="tak">
+                <etykieta>Akceptuję <link source="https://www.youtube.com/watch?v=dQw4w9WgXcQ">regulamin przetwarzania danych osobowych:</link></etykieta>
+                <domyslna_wartosc zaznaczony="nie" />
+            </pole>
+
+            <akcja typ="przycisk">
+                <etykieta>Wyślij</etykieta>
+            </akcja>
+
+            <akcja typ="przycisk">
+                <etykieta>Resetuj</etykieta>
+            </akcja>
+        </formularz>
+        <powrot>
+            <link source="#goraStrony">Wróć na górę strony</link>
+        </powrot>
+    </strona>
+</szydelkowanie>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Galeria prac</title>
+        <link rel="stylesheet" href="galeria.css">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/css/lightbox.min.css" rel="stylesheet" />
+    </head>
+    <body>
+        <header>
+            <nav>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-input" hidden> <label for="menu-toggle" class="hamburger-toggle" aria-controls="menu-list" aria-label="Toggle navigation">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16"><path fill="#c6dea6" fill-rule="evenodd" d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75ZM0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8Zm.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5H.75Z" clip-rule="evenodd"/></svg>
+                </label>
+                <div class="menu-offcanvas" id="menu-list">
+                    <ul>
+                        <li><a href="glowna.html">Strona główna</a></li>
+                        <li class="dropdown">
+                            <a href="oMnie.html">O mnie</a>
+                            <div class="dropdown-content">
+                                <a href="oMnie.html#historia">Moja historia</a>
+                                <a href="oMnie.html#kontakt">Kontakt</a>
+                            </div>
+                        </li>
+                        <li><a href="galeria.html">Galeria prac</a></li>
+                        <li><a href="jakzaczac.html">Jak zacząć?</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div id="main_content">
+                <div class="title">
+                    <h2 id="goraStrony">Galeria prac</h2>
+                    <hr class="separator">
+                </div>
+
+                <div id="obrazekZTekstem">
+                    <div class="tekst">
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 1360 1000"><path fill="#000000" d="M1360 1v1000H0V1h1360zM120 881h1120V121H120v760zm1000-560q0 33-23.5 56.5T1040 401t-56.5-23.5T960 321t23.5-56.5T1040 241t56.5 23.5T1120 321zm43 473q2 1 1 4t-4 3H204q-4 0-4-4v-2q18-36 135-280t144-299q1-2 3.5-2.5t3.5 1.5l311 386l152-122h7l1 2q39 50 101.5 155T1163 794z"/></svg>
+                            Galeria moich prac oraz inspiracji na projekty z internetu:
+                        </h2> 
+                    </div>
+                    <div class="zdjecia-kontener">
+                        <img src="tapestry.jpg" title="Popularne plakaty 'tapestry'" alt="Popularne plakaty 'tapestry'">
+                        <img src="amigurumi.jpeg" title="Amigurumi postaci z anime zrobione przeze mnie na zamówienie" alt="Amigurumi postaci z anime zrobione przeze mnie na zamówienie">
+                        <img src="mojSweter.jpg" title="Ażurowy sweterek (który również wykonałam w kremowym kolorze, jednak nie mam zdjęcia)" alt="Ażurowy sweterek">
+
+                        <img src="kamizelka.jpeg" title="Kamizelka 'vest' wykonana przeze mnie" alt="Kamizelka 'vest' wykonana przeze mnie">
+                        <img src="leniwiec.jpg" title="Ozdoba na doniczkę" alt="Ozdoba na doniczkę">
+                        <img src="torba.jpg" title="Torba wykonana z pomocą 'granny square'" alt="Torba wykonana z pomocą 'granny square'">
+
+                        <img src="spodnica.jpg" title="Spódnica maxi. Takie projekty zajmują nawet pół roku w górę!" alt="Spódnica maxi">
+                        <img src="kolczyki.jpg" title="Kolczyki kwiaty. Projekty tego typu wymagają dużej dokładności. Wykorzystano bardzo cienką włóczkę" alt="Kolczyki kwiaty">
+                        <img src="zaba.jpg" title="Żaba na szydełku to kolejny uroczy przykład amigurumi" alt="Żaba na szydełku">
+                        <a href="karta.jpg" data-lightbox="galeria-prac" data-title="Popularne plakaty 'tapestry'">
+                            <img src="karta.jpg" alt="Popularne plakaty 'tapestry'">
+                        </a>
+                        <a href="czapki.jpg" data-lightbox="galeria-prac" data-title="Popularne plakaty 'tapestry'">
+                            <img src="czapki.jpg" alt="Popularne plakaty 'tapestry'">
+                        </a>
+                        <a href="torebka.jpg" data-lightbox="galeria-prac" data-title="Popularne plakaty 'tapestry'">
+                            <img src="torebka.jpg" alt="Popularne plakaty 'tapestry'">
+                        </a>
+
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="page_footer">
+            <p>Projekt na HiH, Julia Radulska</p>
+        </footer>
+
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.4/js/lightbox.min.js"></script>
+
+    </body>
+</html>

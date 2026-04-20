@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Jak zacząć?</title>
+        <link rel="stylesheet" href="jakZaczac.css">
+        <script src="geolokacja.js"></script>
+        <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+        <link rel="stylesheet" href="jquery-ui.css">
+        <script src="jquery-ui.js"></script>
+        <script>
+            $( function() {
+            $( "#datepicker" ).datepicker();
+        } );
+        </script>
+        <style>
+            .toggler { width: 500px; height: auto; position: relative; }
+            #button { padding: .5em 1em; text-decoration: none; }
+            #effect { width: 240px; height: auto; min-height: 170px; padding: 0.4em; position: relative; background: #DFF2D8; color: #556F44;}
+            #effect h3 { margin: 0; padding: 0.4em; text-align: center; }
+            #effect p { text-indent: 0; text-align: left; margin: 0; padding: 10px;}
+        </style>
+        <script>
+            $( function() {
+                $( "#button" ).show();
+                var state = true;
+                $( "#button" ).on( "click", function() {
+                if ( state ) {
+                    $( "#effect" ).animate({
+                    backgroundColor: "#556F44",
+                    color: "#C6DEA6",
+                    width: 500
+                    }, 1000 );
+                } else {
+                    $( "#effect" ).animate({
+                    backgroundColor: "#DFF2D8",
+                    color: "#556F44",
+                    width: 240
+                    }, 1000 );
+                }
+                state = !state;
+                });
+            } );
+        </script>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-input" hidden> <label for="menu-toggle" class="hamburger-toggle" aria-controls="menu-list" aria-label="Toggle navigation">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16"><path fill="#c6dea6" fill-rule="evenodd" d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75ZM0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8Zm.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5H.75Z" clip-rule="evenodd"/></svg>
+                </label>
+                <div class="menu-offcanvas" id="menu-list">
+                    <ul>
+                        <li><a href="glowna.html">Strona główna</a></li>
+                        <li class="dropdown">
+                            <a href="oMnie.html">O mnie</a>
+                            <div class="dropdown-content">
+                                <a href="oMnie.html#historia">Moja historia</a>
+                                <a href="oMnie.html#kontakt">Kontakt</a>
+                            </div>
+                        </li>
+                        <li><a href="galeria.html">Galeria prac</a></li>
+                        <li><a href="jakzaczac.html">Jak zacząć?</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div id="main_content">
+                <div class="title">
+                    <h2 id="goraStrony">Jak zacząć swoją przygodę z szydełkiem?</h2>
+                    <hr class="separator">
+                </div>
+
+                <div id="obrazekZTekstem">
+                    <div class="zdjecia-kontener">
+                        <img src="cover.jpg" alt="Włóczka">
+                    </div>
+
+                    <div class="tekst">
+
+                       <p id="wstep">
+                        <b>Szydełkowanie to wspaniałe hobby, które pozwala tworzyć piękne i praktyczne przedmioty za pomocą prostych narzędzi i materiałów. 
+                            Jeśli jesteś zainteresowany rozpoczęciem swojej przygody z szydełkowaniem, oto kilka porad, które pomogą Ci zacząć:</b>
+                        </p>
+
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 32 32"><path fill="#000000" d="m8.914 24.5l4.257-4.257l-1.414-1.414L7.5 23.086l-.793-.793a1 1 0 0 0-1.414 0l-4 4a1 1 0 0 0 0 1.414l3 3a1 1 0 0 0 1.414 0l4-4a1 1 0 0 0 0-1.414ZM5 28.586L3.414 27L6 24.414L7.586 26Z"/><path fill="#000000" d="M24 30a6.007 6.007 0 0 1-6-6a5.84 5.84 0 0 1 .21-1.547L9.548 13.79A5.848 5.848 0 0 1 8 14a5.976 5.976 0 0 1-5.577-8.184l.558-1.421l3.312 3.312a1.023 1.023 0 0 0 1.413 0a.999.999 0 0 0 0-1.414L4.395 2.979l1.423-.557A5.977 5.977 0 0 1 14 8a5.84 5.84 0 0 1-.21 1.547l8.663 8.663A5.855 5.855 0 0 1 24 18a5.976 5.976 0 0 1 5.577 8.184l-.557 1.421l-3.313-3.312a1.023 1.023 0 0 0-1.413 0a.999.999 0 0 0-.001 1.414l3.313 3.313l-1.422.558A5.96 5.96 0 0 1 24 30ZM10.062 11.476l10.461 10.461l-.239.61a3.975 3.975 0 0 0 3.466 5.445l-.871-.87a3 3 0 0 1 0-4.243a3.072 3.072 0 0 1 4.243 0l.87.871a3.976 3.976 0 0 0-5.446-3.466l-.609.239l-10.46-10.46l.24-.61A3.975 3.975 0 0 0 8.25 4.008l.87.87a3 3 0 0 1 0 4.243a3.072 3.072 0 0 1-4.243 0l-.87-.871a3.975 3.975 0 0 0 5.445 3.466Z"/><path fill="#000000" d="M29.123 2.85a3.072 3.072 0 0 0-4.243 0l-7.48 7.48l1.414 1.414l7.48-7.48a1.024 1.024 0 0 1 1.414 0a1.002 1.002 0 0 1 0 1.414l-7.48 7.48l1.414 1.415l7.48-7.48a3.003 3.003 0 0 0 0-4.243Z"/></svg>
+                            Narzędzia:
+                        </h2> 
+                        <p>Aby rozpocząć projekt na szydełku ważny jest dobór odpowiednich narzędzi, zgodnie z etykietą na włóczce jak i samym zamysłem projektu.</p>
+                        <ul class="glownaLista">
+                            <li>Szydełko - Wybierz szydełko odpowiednie do rodzaju włóczki, którą zamierzasz używać. Szydełka są dostępne w różnych rozmiarach, więc zacznij od średniego rozmiaru, np. 4-5 mm.</li>
+                            <li>Włóczka - Na początek wybierz miękką i łatwą do pracy włóczkę, taką jak bawełniana lub akrylowa. Unikaj zbyt cienkich lub zbyt grubych włóczek na początku.</li>
+                            <li>Nożyczki - Przydatne do cięcia włóczki.</li>
+                            <li>Igła dziewiarska - Do wykańczania projektów i ukrywania końcówek włóczki.</li>
+                        </ul>
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 512 512"><path fill="#000000" d="M338.6 27.83c-8.1-.03-14.8 2.23-20.9 6.37c-19.1 12.88-32.9 49.62-39.4 103.4l10.7 9c15.1-43.5 29.9-88.7 57.2-118.14c-2.7-.42-5.2-.63-7.6-.63zm27.3 6.7C338.2 60.14 321.3 109.5 303.8 159l10.8 9.1c11.2-24 22.3-49.1 35.1-71.07c11.5-19.85 24.5-37.4 41.2-48.43c-9.1-6.1-17.4-10.75-25-14.07zm40.8 25.68c-15.2 7.85-28.7 24.06-41 45.09c26.3-16.06 44.7-24.41 59.7-29.18c-3.3-3.05-6.8-6.16-10.6-9.33c-2.7-2.31-5.4-4.49-8.1-6.58zm33.4 30.48c-19 4.43-42.7 14.21-91.3 46.91c-3.3 6.7-6.4 13.5-9.6 20.3c39.6-19 81.7-41.1 119.1-43.4c-4.3-7.3-10.3-15.29-18.2-23.81zm24.8 41.71c-6 0-12.5.9-19.4 2.4c-7.4 9-12.5 21.3-15 33.7c-1.5 7.1-2 14.3-1.9 20.7c18.1-10.2 30.1-21.1 35.1-32.4c3.4-7.5 4.3-15.3 2.1-24.4h-.9zm-45 9.9c-9.4 3.4-19.3 7.5-29.4 11.9c-10.4 20.1-14.8 39.9-15.2 57.2c13.2-4.2 25.1-8.7 35.7-13.4c-1.2-10-.6-21.4 1.8-33.1c1.5-7.6 3.9-15.2 7.1-22.6zM269.8 154l-19.3 23l84.2 70.7l19.3-23l-84.2-70.7zm96.3 11.3c-11.8 5.5-23.6 11.1-35.3 16.4l26.9 22.5c.9-12.4 3.6-25.5 8.4-38.9zm-127.2 25.5l-50.1 59.7l84.3 70.7l50.1-59.7l-84.3-70.7zm178.3 24.6c-10.4 4.5-21.9 8.7-34.2 12.6c8.2.9 18.7 2.4 29.4 4.8c11.2 2.5 22.4 6.2 30.3 10.6c7.9 4.5 11.8 9.1 12.4 13.7v.1c.8 6.3-.4 10.8-3.2 15.2c-2.8 4.4-7.6 8.7-14.1 12.8c-13.2 8-33.1 14.5-53.7 21c-20.5 6.6-41.8 13.1-58.8 22.9c-17 9.9-30.6 24.7-30.3 45.1c.2 19.1 11.8 35.5 27.1 49.2c15.3 13.7 34.8 25.3 54.2 34.9c38.8 19.1 77.2 30.3 77.2 30.3l5-17.2s-37.2-10.9-74.2-29.3c-18.5-9.1-36.9-20.2-50.2-32.1c-13.3-12-20.9-24.3-21.1-36c-.2-12.8 7.1-21 21.3-29.3c14.3-8.2 34.7-14.8 55.3-21.3c20.6-6.5 41.4-13 57.6-22.9c8-4.9 15.1-10.8 19.9-18.5c4.9-7.6 7.1-17.1 5.8-27.1c-1.6-12.5-10.8-21.2-21.3-27.2c-10.2-5.8-22.4-9.5-34.4-12.3zm-239.9 48.9l-19.3 23l84.2 70.7l19.3-23l-84.2-70.7zm-40.6 36.3c-13.2 4.2-25.2 8.7-35.7 13.4c1.2 10 .6 21.4-1.83 33.1c-1.55 7.6-3.88 15.3-7.14 22.6c9.47-3.4 19.37-7.5 29.47-11.9c10.4-20.1 14.8-39.9 15.2-57.2zm17.6 7.2c-.9 12.4-3.6 25.5-8.4 38.9c11.8-5.5 23.6-11.1 35.2-16.4l-5.2-4.4l-21.6-18.1zm-70.85 15c-18.08 10.2-30.14 21.1-35.17 32.4c-3.35 7.5-4.27 15.3-2.07 24.4c6.27.1 13.1-.8 20.37-2.4c7.37-9 12.44-21.3 14.96-33.7c1.47-7.1 2.03-14.3 1.91-20.7zm113.95 21.1c-11.2 24-22.3 49.1-35.1 71.1c-11.5 19.8-24.5 37.3-41.1 48.4c9 6.1 17.3 10.7 24.9 14.1c27.7-25.6 44.6-75 62.1-124.5l-10.8-9.1zm-24.6 10.2c-39.6 19-81.77 41.1-119.05 43.4c4.28 7.3 10.29 15.3 18.15 23.8c19.08-4.4 42.7-14.3 91.3-46.9c3.3-6.7 6.4-13.5 9.6-20.3zm50.2 11.3c-15.1 43.5-29.9 88.7-57.2 118.1c11.6 1.9 20.5-.3 28.5-5.7c19.1-12.9 32.9-49.6 39.4-103.4l-10.7-9zm-76.7 41.3c-26.3 16.1-44.7 24.4-59.73 29.1c3.35 3.1 6.88 6.2 10.67 9.4c2.75 2.3 5.46 4.5 8.06 6.6c15.2-7.9 28.7-24 41-45.1z"/></svg>
+                            Materiały i podstawowe sploty:
+                        </h2>
+                        <h3>Włóczka:</h3>
+                        <p>
+                            Do szydełkowania używa się z włókien naturalnych <i>(roślinnych i zwierzęcych)</i> i chemicznych. 
+                            Przędza naturalna roślinna, z której najczęściej powstają produkty szydełkowe to: bawełna, len, juta, sizal.
+                        </p>
+                        <p>
+                            Do najpopularniejszych włókien pochodzenia zwierzęcego użytkowanych w szydełkowaniu zaliczamy jedwab i wełnę. 
+                            W przypadku włókien chemicznych sztucznych i syntetycznych: akryl, nylon, poliester, poliolefiny i wiskozę. 
+                            Stosuje się też bambus, włóczkę naturalną poddaną obróbce chemicznej oraz mieszanki włókien naturalnych i chemicznych.
+                        </p>
+                        <p>
+                            Na początek polecam włóczki bawełniane lub akrylowe o średniej grubości (np. kategoria 4 - medium). 
+                            Są one łatwe do pracy i dostępne w różnych kolorach. Są również przystępne cenowo. 
+                            Włóczka bawełniana jest idealna na letnie projekty, podczas gdy akrylowa jest bardziej uniwersalna.
+                        </p>
+
+                        <p class="wazne">
+                            <b>Ważne:</b> Unikaj zbyt cienkich włóczek (np. kategoria 0-2) na początek, ponieważ mogą być trudniejsze do pracy dla początkujących.
+                            Sprawdź etykietę włóczki, aby dowiedzieć się, jaki rozmiar szydełka jest zalecany do danej włóczki. 
+                            <b>Nie wyrzucaj banderoli!</b> Kiedy skończy Ci się motek, warto mieć etykietę pod ręką, aby dobrać dokładnie taki sam kolor.
+                        </p>
+
+                        <h3>Ściegi:</h3>
+                        <p>
+                            Wyróżnia się 4 podstawowe ściegi szydełkowe: <b>łańcuszek, oczko ścisłe, półsłupek i słupek</b>. Wszystkie pozostałe ściegi i sploty powstają na ich bazie.
+                        </p>
+
+                        <p>
+                            Najprostszy z nich to łańcuszek, który jest podstawą do rozpoczęcia każdego projektu szydełkowego. Następnie warto nauczyć się oczka ścisłego, które jest używane do tworzenia gęstych i trwałych tkanin.
+                            Półsłupek i słupek są bardziej zaawansowanymi ściegami, które pozwalają na tworzenie różnych tekstur i wzorów. Po opanowaniu tych podstawowych ściegów, możesz zacząć eksperymentować z bardziej skomplikowanymi wzorami i technikami.
+                            Do tworzenia amigurumi najczęściej używa się oczka ścisłego. Żeby jednak rozpocząć pracę nad pluszakiem lub nawet czapką, musisz najpierw opanować podstawowe ściegi i <a href="https://www.youtube.com/watch?v=p298HxgsO1s" target="_blank">magiczne kółko</a>.
+                        </p>
+
+                        <h3>Do nauki nie potrzebujesz żadnych płatnych kursów! Wystarczy cierpliwość i odpowiednie filmy instruktażowe na Youtube. Nauka
+                            szydełkowania to proces, który wymaga praktyki i cierpliwości. Nie zrażaj się początkowymi trudnościami - z czasem nabierzesz wprawy i pewności siebie. Powodzenia!
+                        </h3>
+
+                        <h2 id="polecane">
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 1024 768"><path fill="#000000" d="M928 736q-222 32-416 32q-86 0-190-8t-165-16l-61-8q-27-5-47.5-37.5t-30-78.5t-14-86T0 461V307Q0 52 96 32Q318 0 512 0q86 0 190 8t165 16l61 8q29 4 49.5 36.5T1007 148t13 86t4 73v154q0 36-3 73t-12 85t-30 80t-51 37zM693 359L431 199q-11-10-29-5.5T384 208v352q0 11 18 15t29-6l262-160q11-10 11-25t-11-25z"/></svg>
+                            Polecane kanały YouTube do nauki szydełkowania i dalszych projektów:
+                        </h2>
+                        <table>
+                            <tr>
+                                <th>Nazwa kanału</th>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.youtube.com/@simplydaisy15" target="_blank">simplydaisy</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.youtube.com/c/AmigurumiToday" target="_blank">Amigurumi Today</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.youtube.com/@AlliNicole/featured" target="_blank">Alli Nicole</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.youtube.com/@amazingishgrace/videos" target="_blank">amazingishgrace</a></td>
+                            </tr>
+                            <tr>
+                                <td><a href="https://www.youtube.com/@AmiaMikanclCrochet" target="_blank">AmiaMikancl Crochet</a></td>
+                            </tr>
+                        </table>
+
+                        <br><h2 id="naglowekProjekty" style="display: none;">Zapisz swoje pomysły na projekty i zacznij je realizować!</h2>
+                        <ul id="listaProjektow">
+                        </ul>
+                        <button id="dodajProjekt" style="display: none;">Dodaj projekt</button>
+                        <button id="usunProjekt" style="display: none;">Usuń najstarszy projekt</button>
+                            
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="-2 -2 24 24"><path fill="#000000" d="m5.72 14.456l1.761-.508l10.603-10.73a.456.456 0 0 0-.003-.64l-.635-.642a.443.443 0 0 0-.632-.003L6.239 12.635l-.52 1.82zM18.703.664l.635.643c.876.887.884 2.318.016 3.196L8.428 15.561l-3.764 1.084a.901.901 0 0 1-1.11-.623a.915.915 0 0 1-.002-.506l1.095-3.84L15.544.647a2.215 2.215 0 0 1 3.159.016zM7.184 1.817c.496 0 .898.407.898.909a.903.903 0 0 1-.898.909H3.592c-.992 0-1.796.814-1.796 1.817v10.906c0 1.004.804 1.818 1.796 1.818h10.776c.992 0 1.797-.814 1.797-1.818v-3.635c0-.502.402-.909.898-.909s.898.407.898.91v3.634c0 2.008-1.609 3.636-3.593 3.636H3.592C1.608 19.994 0 18.366 0 16.358V5.452c0-2.007 1.608-3.635 3.592-3.635h3.592z"/></svg>
+                            Chciałbyś podzielić się swoimi doświadczeniami lub masz pytania? Napisz do mnie!
+                        </h2>
+
+                        <form action="odbierz.php" method="post" id="formularz">
+                            <label class="stylNapisuFormularza">Imię:</label><br>
+                            <input type="text" name="name" required><br><br>
+
+                            <label class="stylNapisuFormularza">Email:</label><br>
+                            <input type="email" name="email" required><br><br>
+
+                            <p class="stylNapisuFormularza">Płeć (opcjonalnie, podawana w celu statystyk):</p><br>
+                            <input type="radio" name="plec" value="Kobieta">
+                            <label class="radio-label">Kobieta</label>
+                            <input type="radio" name="plec" value="Mężczyzna">
+                            <label class="radio-label">Mężczyzna</label>
+                            <input type="radio" name="plec" value="Inne">
+                            <label class="radio-label">Wolę nie podawać</label><br><br>
+
+                            <label class="stylNapisuFormularza">Powód wiadomości:</label><br>
+                            <select name="wybor">
+                                <option value="Zamowienie">Złóż zamówienie</option>
+                                <option value="Pomysł">Pomysł na ulepszenie strony</option>
+                                <option value="Pytanie">Pytanie do nauki szydełkowania</option>
+                                <option value="Inne">Inne</option>
+                            </select><br><br>
+
+                            <label class="stylNapisuFormularza">Data urodzenia (opcjonalnie):</label>
+                            <input type="date" id="birthday" name="birthday"><br><br>
+
+                            <label class="stylNapisuFormularza">Treść:</label><br>
+                            <textarea id="message" name="message" rows="4" cols="50" required></textarea><br><br>
+
+                            <label class="stylNapisuFormularza">Wybierz dogodny termin kontaktu:</label><br>
+                            <input type="text" id="datepicker"><br><br>
+
+                            <input type="checkbox" id="regulamin" name="regulamin" value="Akceptuję" required>
+                            <label class="stylNapisuFormularza"> Akceptuję <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ">regulamin przetwarzania danych osobowych</a></label><br><br>
+
+                            <div class="toggler">
+                                <div id="effect" class="ui-widget-content ui-corner-all">
+                                    <h3 class="ui-widget-header ui-corner-all">UWAGA</h3>
+                                    <p>
+                                    Staramy się odpowiadać na wiadomości w ciągu 48 godzin w dni robocze lub do wybranej daty odpowiedzi. Jeśli nie otrzymasz odpowiedzi w tym czasie, prosimy o ponowny kontakt.
+                                    </p>
+                                </div>
+                            </div><br>
+                            <button type="button" id="button" class="ui-state-default ui-corner-all" style="display: none;">Sprawdź efekt!</button><br><br>
+
+                            <input type="submit" value="Wyślij">
+                            <input type="reset" value="Resetuj">
+                        </form>
+
+                        <a href="#goraStrony">Wróć na górę strony</a>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer id="page_footer">
+            <p>Projekt na HiH, Julia Radulska</p>
+        </footer>
+    
+
+    </body>
+</html>

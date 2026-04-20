@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta charset="UTF-8">
+        <title>Moje hobby - szydełkowanie</title>
+        <link rel="stylesheet" href="glowna.css">
+        <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+    </head>
+    <body>
+        <header>
+            <nav>
+                <input type="checkbox" id="menu-toggle" class="menu-toggle-input" hidden> <label for="menu-toggle" class="hamburger-toggle" aria-controls="menu-list" aria-label="Toggle navigation">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 16 16"><path fill="#c6dea6" fill-rule="evenodd" d="M0 3.75A.75.75 0 0 1 .75 3h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 3.75ZM0 8a.75.75 0 0 1 .75-.75h14.5a.75.75 0 0 1 0 1.5H.75A.75.75 0 0 1 0 8Zm.75 3.5a.75.75 0 0 0 0 1.5h14.5a.75.75 0 0 0 0-1.5H.75Z" clip-rule="evenodd"/></svg>
+                </label>
+                <div class="menu-offcanvas" id="menu-list">
+                    <ul>
+                        <li><a href="glowna.html">Strona główna</a></li>
+                        <li class="dropdown">
+                            <a href="oMnie.html">O mnie</a>
+                            <div class="dropdown-content">
+                                <a href="oMnie.html#historia">Moja historia</a>
+                                <a href="oMnie.html#kontakt">Kontakt</a>
+                            </div>
+                        </li>
+                        <li><a href="galeria.html">Galeria prac</a></li>
+                        <li><a href="jakzaczac.html">Jak zacząć?</a></li>
+                    </ul>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <div id="main_content">
+                <div class="title">
+                    <h2 id="goraStrony">🔮⭐ Twórca ⭐🔮</h2>
+                    <hr class="separator">
+                </div>
+                <div id="obrazekZTekstem">
+                    <div class="zdjecia-kontener">
+                        <img src="ja.jpg" alt="Ja szydełkująca na kanapie">
+                        <p id="opisObrazka"><b>Poniżej amigurumi postaci z anime wykonane przeze mnie na zamówienie dla znajomej:</b></p>
+                        <img src="amigurumi.jpeg" alt="Amigurumi na zamówienie">
+                    </div>
+                    <div class="tekst">
+                        <h2 id="historia">
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 256 256"><path fill="#000000" d="M160 40a32 32 0 1 0-32 32a32 32 0 0 0 32-32Zm-32 16a16 16 0 1 1 16-16a16 16 0 0 1-16 16Zm90.34 78.05l-45.17-51.22a32 32 0 0 0-24-10.83h-42.34a32 32 0 0 0-24 10.83l-45.17 51.22a20 20 0 0 0 28.13 28.43l16.3-13.08l-16.54 62.88A20 20 0 0 0 102 228.8l26-44.87l26 44.87a20 20 0 0 0 36.41-16.52l-16.5-62.88l16.3 13.08a20 20 0 0 0 28.13-28.43Zm-11.51 16.77a4 4 0 0 1-5.66 0c-.21-.2-.42-.4-.65-.58L165 121.76a8 8 0 0 0-12.74 8.24l22.88 87a7.72 7.72 0 0 0 .48 1.35a4 4 0 1 1-7.25 3.38a6.25 6.25 0 0 0-.33-.63L134.92 164a8 8 0 0 0-13.84 0L88 221.05a6.25 6.25 0 0 0-.33.63a4 4 0 0 1-2.26 2.07a4 4 0 0 1-5-5.45a7.72 7.72 0 0 0 .48-1.35L103.74 130A8 8 0 0 0 91 121.76l-35.52 28.48c-.23.18-.44.38-.65.58a4 4 0 1 1-5.66-5.65c.12-.12.23-.24.34-.37l45.32-51.39a16 16 0 0 1 12-5.41h42.34a16 16 0 0 1 12 5.41l45.32 51.39c.11.13.22.25.34.37a4 4 0 0 1 0 5.65Z"/></svg>
+                            Parę słów o mnie
+                        </h2>
+                        <p>Moja przygoda z szydełkowaniem zaczęła się kilka lat temu, kiedy COVID-19 zamknął nas w domu i pozostawił z nudą.
+                        Szukałam wtedy kreatywnego zajęcia, które pozwoliłoby mi się zrelaksować i wyrazić swoją twórczość. Robiąc porządki znalazłam starą włóczkę z zajęć techniki
+                        jeszcze z podstawówki i postanowiłam spróbować swoich sił w szydełkowaniu. Od tamtej pory zakochałam się w tej technice rękodzieła. Pomysłów na projekty mam pełno
+                        i ciągle uczę się nowych wzorów i technik. Szydełkowanie stało się dla mnie nie tylko hobby, ale także sposobem na wyciszenie umysłu i oderwaniem się od codziennych trosk.
+                        Choć pomysłów na projekty jest dużo, to jednak czasem brakuje mi motywacji, aby je zrealizować. Stąd tyle nieskończonch projektów w mojej kolekcji! Może po kolejnym wrócę do tych starszych? <small>(<i>pewnie nie</i>🫣)</small>
+                        </p>
+                        
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 20 20"><path fill="#000000" d="M10 10L2.54 7.02L3 18H1l.48-11.41L0 6l10-4l10 4zm0-5c-.55 0-1 .22-1 .5s.45.5 1 .5s1-.22 1-.5s-.45-.5-1-.5zm0 6l5.57-2.23c.71.94 1.2 2.07 1.36 3.3c-.3-.04-.61-.07-.93-.07c-2.55 0-4.78 1.37-6 3.41A6.986 6.986 0 0 0 4 12c-.32 0-.63.03-.93.07c.16-1.23.65-2.36 1.36-3.3z"/></svg>
+                            Jak zaczęłam naukę szydełkowania?
+                        </h2>
+                        <p>Pierwsze kroki w szydełkowaniu stawiałam dzięki filmikom na YouTube (linki do polecanych kanałów znajdziesz <a href="jakzaczac.html#polecane">tutaj</a>). Było tam mnóstwo tutoriali dla początkujących, które krok po kroku pokazywały, jak wykonać podstawowe ściegi i proste projekty.
+                           Nie była to najprostsza droga, ponieważ szydełkowanie wymaga ogromnej cierpliwości i precyzji, a ja często się zniechęcałam, gdy coś mi nie wychodziło.
+                           Wiele razy rozrywałam włóczkę przez przypadek, marnowałam dziesiątki metrów materiału aby nauczyć się prawidłowo robić oczka. Jednak z czasem, dzięki praktyce i wytrwałości, zaczęłam robić postępy.
+                           Po opanowaniu podstawowych ściegów, od razu przeszłam do robienia większego projektu, jakim była letnia koszulka z wiązaniem z tyłu. Napotkałam wiele problemów po drodze, kupując zły kolor włóczki czy robiąc koszulkę za małą.
+                           Z tego powodu zmuszona byłam do niszczenia projektu i zaczynania go od nowa 2 razy. Byłam bliska poddania się, jednak dziś jest to mój ulubiony element garderoby na lato!
+                        </p>
+                        <p>
+                            Od tamtej pory nauczyłam się wielu nowych technik i wzorów, eksperymentując z różnymi rodzajami włóczki i narzędziami. Nauczyłam się tworzyć projekty znacznie większe, takie jak swetry czy amigurumi.
+                            Niektóre z nich udało mi się nawet sprzedać dla zainteresowanych znajomych i rodziny. Dodatkowo, szydełkowanie pozwoliło mi zaoszczędzić czas i pieniądze na prezenty, ponieważ mogłam tworzyć unikalne, ręcznie robione upominki dla bliskich.
+                        </p>
+
+                        <h2>
+                            <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 24 24"><path fill="#000000" d="M12 12.5a3.5 3.5 0 1 0 0 7a3.5 3.5 0 0 0 0-7ZM10.5 16a1.5 1.5 0 1 1 3 0a1.5 1.5 0 0 1-3 0Z"/><path fill="#000000" d="M17.526 5.116L14.347.659L2.658 9.997L2.01 9.99V10H1.5v12h21V10h-.962l-1.914-5.599l-2.098.715ZM19.425 10H9.397l7.469-2.546l1.522-.487L19.425 10ZM15.55 5.79L7.84 8.418l6.106-4.878l1.604 2.25ZM3.5 18.169v-4.34A3.008 3.008 0 0 0 5.33 12h13.34a3.009 3.009 0 0 0 1.83 1.83v4.34A3.009 3.009 0 0 0 18.67 20H5.332A3.01 3.01 0 0 0 3.5 18.169Z"/></svg>
+                            Czy da się na tym zarobić?
+                        </h2>
+                        <p>
+                            Jeśli myślisz o szydełkowaniu jako o sposobie na zarabianie pieniędzy, to odpowiedź brzmi: tak, jest to możliwe, ale wymaga to dużo pracy i zaangażowania.
+                            Wiele osób sprzedaje swoje ręcznie robione wyroby na platformach takich jak Etsy, Instagram czy Facebook Marketplace. Można tam znaleźć klientów, którzy doceniają unikalność i jakość ręcznie robionych produktów.
+                            Jednak konkurencja jest duża, więc ważne jest, aby wyróżnić się na tle innych sprzedawców. Dobrze wykonane zdjęcia, atrakcyjne opisy produktów i aktywna obecność w mediach społecznościowych mogą pomóc przyciągnąć klientów.
+                            Niestety szydełkowanie może być czasochłonne, więc ważne jest, aby odpowiednio wycenić swoje produkty, uwzględniając koszty materiałów i czas poświęcony na ich wykonanie.
+                            To właśnie ze względu na czasochłonność wielu szydełkowiczów traktuje to jako hobby lub dodatkowe źródło dochodu, a nie główne zajęcie zarobkowe, ponieważ mało ludzi jest w stanie docenić wartość ręcznie robionych wyrobów na tyle, aby pokryć koszty i czas pracy.
+                        </p>
+                        <p>
+                            Osobiście szydełkowanie sprawia mi ogromną radość i satysfakcję, niezależnie od tego, czy zarabiam na tym pieniądze, czy nie. 
+                            Moje doświadczenie ze sprzedażą jest bardzo ograniczone, ponieważ raczej skupiam się na tworzeniu rzeczy dla siebie i bliskich w formie prezentów.
+                            Jednakże, jeśli ktoś jest zainteresowany zakupem moich prac, chętnie podejmę się realizacji zamówienia.
+                        </p>
+                    </div>
+                </div>
+                <h2 id="kontakt">
+                    <svg class="ikona-naglowka" xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 26 26"><path fill="#000000" d="M22.386 18.026c-1.548-1.324-3.119-2.126-4.648-.804l-.913.799c-.668.58-1.91 3.29-6.712-2.234c-4.801-5.517-1.944-6.376-1.275-6.951l.918-.8c1.521-1.325.947-2.993-.15-4.71l-.662-1.04C7.842.573 6.642-.552 5.117.771l-.824.72c-.674.491-2.558 2.087-3.015 5.119c-.55 3.638 1.185 7.804 5.16 12.375c3.97 4.573 7.857 6.87 11.539 6.83c3.06-.033 4.908-1.675 5.486-2.272l.827-.721c1.521-1.322.576-2.668-.973-3.995l-.931-.801z"/></svg>
+                    Zdecydowałeś się zacząć szydełkować i potrzebujesz wskazówek? A może chciałbyś zamówić u mnie coś dla siebie lub bliskiej osoby?
+                    Skontaktuj się ze mną!
+                </h2>
+                <p class="dol">
+                    <a href="tel:+48123456789" target="_blank">📞 Telefon: +48 123 456 789</a>
+                </p>
+                <p class="dol">
+                    <a href="https://www.google.com/maps/place/Stary+%C5%BBuraw+Portowy/@54.3500474,18.6531996,16z/data=!4m15!1m8!3m7!1s0x46fd739f931aa197:0x612ceb5f9d382717!2zR8WCw7N3bmUgTWlhc3RvLCBHZGHFhHNr!3b1!8m2!3d54.351817!4d18.6508135!16s%2Fg%2F120kg__t!3m5!1s0x46fd73a71ad66957:0x9dd0859aad9f2fc1!8m2!3d54.3504943!4d18.6575279!16s%2Fg%2F120t41jn?entry=ttu&g_ep=EgoyMDI1MTExMi4wIKXMDSoASAFQAw%3D%3D" target="_blank">🗺️ Adres: Gdańsk Stary Żuraw Portowy</a><br>
+                </p>
+                <p class="dol">
+                    Lub skontaktuj się przez maila, korzystając z formularza zamieszczonego na kolejnej stronie:
+                </p>
+                <div class="kontenerSrodkuj">
+                    <a href="jakzaczac.html#formularz" class="przyciskLink">Kliknij i przejdź!</a>
+                </div>
+                <p class="dol" style="margin-top: 30px;">
+                    <button id="findMe" style="display: none;">Pokaż moją lokalizację</button>
+                </p>
+                <div id="map" style="display: none;"></div>
+            </div>
+            <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+            <script src="geolokacja.js"></script>
+        </main>
+
+        <footer id="page_footer">
+            <p>Projekt na HiH, Julia Radulska</p>
+        </footer>
+
+        
+    </body>
+</html>

@@ -1,0 +1,88 @@
+<!ENTITY % atrybutyZdjecia "source CDATA #REQUIRED opis CDATA #IMPLIED">
+
+
+<!ELEMENT szydelkowanie (strona+)>
+
+<!ELEMENT strona (tytul | rozdzial | wstep | zdjecie | odnosnik | opisDoZdjec | tabela | formularz | powrot | daneKontaktowe | galeria | opis)*>
+<!ATTLIST strona id CDATA #REQUIRED>
+
+
+<!ELEMENT tytul (#PCDATA)>
+<!ELEMENT tytulRozdzialu (#PCDATA)>
+<!ELEMENT wstep (#PCDATA)>
+<!ELEMENT opisDoZdjec (#PCDATA)>
+<!ELEMENT punkt (#PCDATA)>
+<!ELEMENT zacheta (#PCDATA)>
+<!ELEMENT wazne (#PCDATA)>
+<!ELEMENT numer (#PCDATA)>
+<!ELEMENT adres (#PCDATA)>
+<!ELEMENT przycisk (#PCDATA)>
+
+
+<!ELEMENT opis (#PCDATA | link | punkt)*>
+
+<!ELEMENT link (#PCDATA)>
+<!ATTLIST link %atrybutyZdjecia;>
+
+<!ELEMENT zdjecie EMPTY>
+<!ATTLIST zdjecie %atrybutyZdjecia;>
+
+<!ELEMENT rozdzial (tytulRozdzialu | opis | tabela | punkt | podrozdzial | zacheta)*>
+
+<!ELEMENT podrozdzial (opis | wazne | link)*>
+<!ATTLIST podrozdzial temat CDATA #IMPLIED>
+
+<!ELEMENT galeria (zdjecie+)>
+
+<!ELEMENT odnosnik (#PCDATA | link)*>
+<!ATTLIST odnosnik miejsce CDATA #REQUIRED>
+
+<!ELEMENT powrot (link)>
+
+
+<!ELEMENT tabela (wiersz+)>
+<!ATTLIST tabela id CDATA #IMPLIED>
+
+<!ELEMENT wiersz (#PCDATA | komorka | link)*>
+<!ATTLIST wiersz naglowek CDATA #IMPLIED>
+
+<!ELEMENT komorka (#PCDATA)>
+<!ATTLIST komorka 
+    naglowek CDATA #IMPLIED
+    temat CDATA #IMPLIED
+>
+
+
+<!ELEMENT formularz (tytul, pole+, akcja*)>
+<!ATTLIST formularz
+    id CDATA #REQUIRED
+    akcja CDATA #REQUIRED
+    metoda (post|get) "post"  
+>
+<!ELEMENT pole (etykieta, opcje?, domyslna_wartosc?)>
+<!ATTLIST pole
+    nazwa CDATA #REQUIRED
+    typ CDATA #REQUIRED
+    wymagane CDATA #REQUIRED
+>
+
+<!ELEMENT etykieta (#PCDATA | link)*>
+
+<!ELEMENT opcje (opcja+)>
+<!ELEMENT opcja (#PCDATA)>
+<!ATTLIST opcja
+    wartosc CDATA #REQUIRED
+    domyslna CDATA #IMPLIED
+>
+
+<!ELEMENT domyslna_wartosc EMPTY>
+<!ATTLIST domyslna_wartosc zaznaczony CDATA #IMPLIED>
+
+<!ELEMENT akcja (etykieta)>
+<!ATTLIST akcja typ CDATA #IMPLIED>
+
+
+<!ELEMENT daneKontaktowe (tytul, kontaktTelefon, kontaktAdres, kontaktPrzycisk)>
+<!ELEMENT kontaktTelefon (etykieta, numer)>
+<!ELEMENT kontaktAdres (etykieta, adres)>
+<!ELEMENT kontaktPrzycisk (etykieta, przycisk)>
